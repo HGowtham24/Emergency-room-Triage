@@ -1,0 +1,6 @@
+{
+  "name": "Emergency Room Triage – Priority Queue by Severity",
+  "description": "Academic hospital emergency room triage dashboard implementing a Min-Heap priority queue by medical severity and arrival order.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
